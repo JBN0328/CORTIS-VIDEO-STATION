@@ -9367,5 +9367,73 @@
     "tags": ["新加坡", "高空飛索", "高空彈跳", "滑道", "滑梯", "辣椒螃蟹", "遊樂園", "遊樂設施"],
     "description": "CORTIS 在新加坡聖淘沙島體驗了Mega Adventure Park的高空飛索（MegaZip）以及 Skypark Sentosa 的高空彈跳和滑道，最後前往餐廳享用著名的辣椒螃蟹等新加坡在地料理。",
     "timestamps": []
+  },
+  {
+    "id": "gB2Qi-04ZfM",
+    "youtubeId": "gB2Qi-04ZfM",
+    "title": "이코노미에서 비즈니스 pullin up",
+    "date": "2026-11-22",
+    "category": "official",
+    "subtype": "八點檔",
+    "members": ["GROUP"],
+    "tags": ["搭飛機", "商務艙", "經濟艙"],
+    "description": "CORTIS成員們為了決定誰能升等至商務艙，透過遊戲競爭商務艙名額，而未勝出的成員則需留在經濟艙。",
+    "timestamps": []
+  },
+  {
+    "id": "ZEX9MtAMq4g",
+    "youtubeId": "ZEX9MtAMq4g",
+    "title": "PYPD JP tour",
+    "date": "2026-11-24",
+    "category": "official",
+    "subtype": "八點檔",
+    "members": ["GROUP"],
+    "tags": ["日本", "PYPD巡演", "NANI"],
+    "description": "CORTIS 在日本巡演期間的幕後花絮與演出過程。",
+    "timestamps": []
+  },
+  {
+    "id": "ust4rA6wK9E",
+    "youtubeId": "ust4rA6wK9E",
+    "title": "[#2026MAMA] CORTIS - REDRED + TNT | Mnet 261121 방송",
+    "date": "2026-11-21",
+    "category": "stage",
+    "subtype": "頒獎典禮",
+    "album": "GREENGREEN",
+    "song":["REDRED", "TNT"],
+    "members": ["GROUP"]
+  },
+  {
+    "id": "E6enZitPATw",
+    "youtubeId": "E6enZitPATw",
+    "title": "[#2026MAMA] CORTIS - REDRED | Mnet 261121 방송",
+    "date": "2026-11-21",
+    "category": "stage",
+    "subtype": "頒獎典禮",
+    "album": "GREENGREEN",
+    "song": "REDRED",
+    "members": ["GROUP"]
+  },
+  {
+    "id": "37sl4AGWO9Q",
+    "youtubeId": "37sl4AGWO9Q",
+    "title": "[#2026MAMA] CORTIS - TNT | Mnet 261121 방송",
+    "date": "2026-11-21",
+    "category": "stage",
+    "subtype": "頒獎典禮",
+    "album": "GREENGREEN",
+    "song": "TNT",
+    "members": ["GROUP"]
+  },
+  {
+    "id": "FELp5S31uJU",
+    "youtubeId": "FELp5S31uJU",
+    "title": "[#2026MAMA] 패닉, 마틴, 성현 (CORTIS) - 왼손잡이 | Mnet 261120 방송",
+    "date": "2026-11-20",
+    "category": "stage",
+    "subtype": "頒獎典禮",
+    "album": "其他歌曲",
+    "song": "왼손잡이",
+    "members": ["MARTIN 朴宇宙", "SEONGHYEON 嚴成玹"]
   }
 ]
