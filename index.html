@@ -3643,6 +3643,74 @@ function renderSidebarNav(
 
 
 /* =========================================================
+   YouTube 縮圖載入與備援
+   - 避免 maxresdefault 的低解析占位圖被誤認為成功載入
+   - 圖片載入失敗時依序嘗試其他 YouTube 縮圖規格
+   - 全部失敗時顯示內建 SVG 占位圖，不留下破圖
+========================================================= */
+
+const THUMBNAIL_FALLBACKS = [
+  // maxresdefault 為第一順位；若不存在或回傳低解析度占位圖，才依序降級
+  'https://img.youtube.com/vi/{id}/sddefault.jpg',
+  'https://img.youtube.com/vi/{id}/hqdefault.jpg',
+  'https://i.ytimg.com/vi/{id}/mqdefault.jpg',
+  'https://img.youtube.com/vi/{id}/default.jpg'
+];
+
+const THUMBNAIL_PLACEHOLDER =
+  'data:image/svg+xml;charset=UTF-8,' +
+  encodeURIComponent(
+    '<svg xmlns="http://www.w3.org/2000/svg" width="480" height="270" viewBox="0 0 480 270">' +
+    '<rect width="480" height="270" fill="#e2e8f0"/>' +
+    '<circle cx="240" cy="112" r="34" fill="#94a3b8"/>' +
+    '<path d="M230 92 L230 132 L263 112 Z" fill="#f8fafc"/>' +
+    '<text x="240" y="190" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" fill="#475569">Thumbnail unavailable</text>' +
+    '</svg>'
+  );
+
+function checkThumbnailQuality(image) {
+  if (!image || image.dataset.placeholder === 'true') return;
+
+  // YouTube 某些不存在的 maxres 圖片會回傳 120x90 占位圖；
+  // 這種情況不會觸發 onerror，因此額外檢查實際圖片寬度。
+  if (image.naturalWidth > 0 && image.naturalWidth < 200) {
+    loadNextThumbnail(image);
+  }
+}
+
+function handleThumbnailError(image) {
+  if (!image || image.dataset.placeholder === 'true') return;
+  loadNextThumbnail(image);
+}
+
+function loadNextThumbnail(image) {
+  const videoId = image.dataset.videoId || '';
+  const fallbackIndex = Number(image.dataset.fallbackIndex || 0);
+
+  if (!videoId || fallbackIndex >= THUMBNAIL_FALLBACKS.length) {
+    image.onerror = null;
+    image.onload = null;
+    image.dataset.placeholder = 'true';
+    image.src = THUMBNAIL_PLACEHOLDER;
+    return;
+  }
+
+  image.dataset.fallbackIndex = String(fallbackIndex + 1);
+  image.onerror = () => loadNextThumbnail(image);
+  image.onload = () => {
+    if (image.naturalWidth > 0 && image.naturalWidth < 200) {
+      loadNextThumbnail(image);
+    }
+  };
+
+  image.src = THUMBNAIL_FALLBACKS[fallbackIndex].replace(
+    '{id}',
+    encodeURIComponent(videoId)
+  );
+}
+
+
+/* =========================================================
    影片卡片
 ========================================================= */
 
@@ -3892,17 +3960,14 @@ function createVideoCardHTML(
 
   /*
    * YouTube Thumbnail
+   * 先使用普遍可取得的 hqdefault，避免 maxresdefault
+   * 在沒有高解析縮圖時回傳 120x90 占位圖、卻不觸發 onerror。
    */
-
-  const thumbnailUrl =
-  `https://img.youtube.com/vi/${encodeURIComponent(
-    item.youtubeId
-  )}/maxresdefault.jpg`;
-
-const thumbnailFallbackUrl =
-  `https://img.youtube.com/vi/${encodeURIComponent(
-    item.youtubeId
-  )}/hqdefault.jpg`;
+  const safeYoutubeId = String(item.youtubeId || '').trim();
+  // 優先使用 YouTube 最高畫質縮圖；若該影片沒有 maxres，會由備援機制逐級降級
+  const thumbnailUrl = safeYoutubeId
+    ? `https://img.youtube.com/vi/${encodeURIComponent(safeYoutubeId)}/maxresdefault.jpg`
+    : '';
 
 
   return `
@@ -3971,7 +4036,11 @@ const thumbnailFallbackUrl =
               object-cover
             "
             loading="lazy"
-            onerror="this.onerror=null;this.src='${thumbnailFallbackUrl}'"
+            decoding="async"
+            referrerpolicy="no-referrer"
+            data-fallback-index="0"
+            onload="checkThumbnailQuality(this)"
+            onerror="handleThumbnailError(this)"
           >
         </div>
 
