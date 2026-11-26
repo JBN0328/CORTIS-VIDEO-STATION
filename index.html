@@ -4038,6 +4038,7 @@ function createVideoCardHTML(
             loading="lazy"
             decoding="async"
             referrerpolicy="no-referrer"
+            data-video-id="${escapeHtml(safeYoutubeId)}"
             data-fallback-index="0"
             onload="checkThumbnailQuality(this)"
             onerror="handleThumbnailError(this)"
