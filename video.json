@@ -9435,5 +9435,17 @@
     "album": "其他歌曲",
     "song": "왼손잡이",
     "members": ["MARTIN 朴宇宙", "SEONGHYEON 嚴成玹"]
+  },
+  {
+    "id": "X0MBGDARBsw",
+    "youtubeId": "X0MBGDARBsw",
+    "title": "best photographer",
+    "date": "2026-11-29",
+    "category": "official",
+    "subtype": "八點檔",
+    "members": ["GROUP"],
+    "tags": ["底片相機", "展覽", "攝影", "爬樹", "跌倒"],
+    "description": "安乾鎬和金主訓用他們拿底片相機拍的照片舉辦展覽，並由其他三名成員決定誰是最佳攝影師。",
+    "timestamps": []
   }
 ]
