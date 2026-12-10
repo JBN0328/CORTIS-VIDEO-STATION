@@ -9470,5 +9470,50 @@
     "tags": ["復刻", "Reels", "拍照"],
     "description": "CORTIS復刻出道前在這座山拍攝過的照片，還有IG Reels的拍攝花絮。",
     "timestamps": []
+  },
+  {
+    "id": "R5Osw8RRXzw",
+    "youtubeId": "R5Osw8RRXzw",
+    "title": "MM A를 가져가",
+    "date": "2026-12-07",
+    "category": "official",
+    "subtype": "八點檔",
+    "members": ["GROUP"],
+    "tags": ["MMA", "頒獎典禮", "年度歌曲", "天生一對"],
+    "description": "CORTIS 準備 2026 MMA頒獎典禮所進行的幕後練習、彩排過程，以及典禮現場的花絮。",
+    "timestamps": []
+  },
+  {
+    "id": "mDLuEBnf8eY",
+    "youtubeId": "mDLuEBnf8eY",
+    "title": "[#AAA2026] CORTIS (코르티스) – ‘ACAI + TNT + YOUNGCREATORCREW + REDRED’",
+    "date": "2026-12-06",
+    "category": "stage",
+    "subtype": "頒獎典禮",
+    "album": "GREENGREEN",
+    "song": ["ACAI", "TNT", "YOUNGCREATORCREW", "REDRED"],
+    "members": ["GROUP"]
+  },
+  {
+    "id": "AetUmWuAwL4",
+    "youtubeId": "AetUmWuAwL4",
+    "title": "[#AAA2026] CORTIS (코르티스) | Full Stage Cam",
+    "date": "2026-12-07",
+    "category": "stage",
+    "subtype": "頒獎典禮",
+    "album": "GREENGREEN",
+    "song": ["ACAI", "TNT", "YOUNGCREATORCREW", "REDRED"],
+    "members": ["GROUP"]
+  },
+  {
+    "id": "UA_XlU_kmoU",
+    "youtubeId": "UA_XlU_kmoU",
+    "title": "[#AAA2026] 코르티스 대상 '올해의 뮤직 프론티어+올해의 노래’ 상 수상 | CORTIS Wins the Grand Prize",
+    "date": "2026-12-10",
+    "category": "other",
+    "subtype": "得獎感言",
+    "members": ["GROUP"],
+    "tags": ["年度音樂開拓者", "年度歌曲", "AAA"],
+    "description": "CORTIS在 2026 AAA頒獎典禮上榮獲「年度音樂開拓者」、「年度歌曲」獎項的得獎感言。"
   }
 ]
