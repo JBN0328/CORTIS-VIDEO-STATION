@@ -9515,5 +9515,38 @@
     "members": ["GROUP"],
     "tags": ["年度音樂開拓者", "年度歌曲", "AAA"],
     "description": "CORTIS在 2026 AAA頒獎典禮上榮獲「年度音樂開拓者」、「年度歌曲」獎項的得獎感言。"
+  },
+  {
+    "id": "p8jRy84EqiA",
+    "youtubeId": "p8jRy84EqiA",
+    "title": "[[#2026MAMA] Red Carpet with CORTIS | Mnet 261121 방송",
+    "date": "2026-11-21",
+    "category": "other",
+    "subtype": "紅毯",
+    "members": ["GROUP"],
+    "tags": [],
+    "description": "CORTIS 2026 MAMA頒獎典禮的紅毯。"
+  },
+  {
+    "id": "dJyKPqX6N0M",
+    "youtubeId": "dJyKPqX6N0M",
+    "title": "[코르티스 '언제나 멋진 다섯남자!' [STARPIC] CORTIS at Kaohsiung National Stadium 20261206",
+    "date": "2026-12-06",
+    "category": "other",
+    "subtype": "紅毯",
+    "members": ["GROUP"],
+    "tags": [],
+    "description": "CORTIS 2026 AAA頒獎典禮的紅毯。"
+  },
+  {
+    "id": "ZN5mi7-_Nho",
+    "youtubeId": "ZN5mi7-_Nho",
+    "title": "코르티스, 컬러도 스타일도 각자 갈 길 가는 중 😍 더팩트뮤직어워즈 레드카펫ㅣ CORTIS / MTN STAR",
+    "date": "2026-09-19",
+    "category": "other",
+    "subtype": "紅毯",
+    "members": ["GROUP"],
+    "tags": [],
+    "description": "CORTIS 2026 AAA頒獎典禮的紅毯。"
   }
 ]
