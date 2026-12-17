@@ -9583,5 +9583,27 @@
     "members": ["GROUP"],
     "tags": [],
     "description": "CORTIS 2026 AAA頒獎典禮的Reaction鏡頭。"
+  },
+  {
+    "id": "GheX4dEtXvs",
+    "youtubeId": "GheX4dEtXvs",
+    "title": "[선공개 현장직캠 4K] 코르티스 '상남자 (Boy In Luv)' CORTIS 4K LIVECAM Ver. @2026 뮤직뱅크 글로벌 페스티벌 IN JAPAN",
+    "date": "2026-12-16",
+    "category": "stage",
+    "subtype": "音樂節/歌謠大戰",
+    "album": "其他歌曲",
+    "song": ["Boy In Luv"],
+    "members": ["GROUP"]
+  },
+  {
+    "id": "doPe_HcOsAE",
+    "youtubeId": "doPe_HcOsAE",
+    "title": "[선공개 보너스캠 4K] 코르티스 '상남자 (Boy In Luv)' CORTIS 4K Bonus Ver. @2026 뮤직뱅크 글로벌 페스티벌 IN JAPAN",
+    "date": "2026-12-16",
+    "category": "stage",
+    "subtype": "音樂節/歌謠大戰",
+    "album": "其他歌曲",
+    "song": ["Boy In Luv"],
+    "members": ["GROUP"]
   }
 ]
