@@ -9638,5 +9638,71 @@
     "members": ["GROUP"],
     "tags": [],
     "description": "CORTIS 在Star News接受關於AAA頒獎典禮的獨家專訪。"
+  },
+  {
+    "id": "VB-lqpOhip4",
+    "youtubeId": "VB-lqpOhip4",
+    "title": "[선공개] K-Choreo 8K 코르티스 직캠 '상남자 (Boy In Luv)' (CORTIS Choreography) @2026 뮤직뱅크 글로벌 페스티벌 IN JAPAN",
+    "date": "2026-12-17",
+    "category": "stage",
+    "subtype": "音樂節/歌謠大戰",
+    "album": "其他歌曲",
+    "song": ["Boy In Luv"],
+    "members": ["GROUP"]
+  },
+  {
+    "id": "Gu-EUbzIhJc",
+    "youtubeId": "Gu-EUbzIhJc",
+    "title": "[선공개] K-Fancam 코르티스 제임스 직캠 '상남자 (Boy In Luv)' (CORTIS JAMES Fancam) @2026 뮤직뱅크 글로벌 페스티벌 IN JAPAN",
+    "date": "2026-12-17",
+    "category": "stage",
+    "subtype": "音樂節/歌謠大戰",
+    "album": "其他歌曲",
+    "song": ["Boy In Luv"],
+    "members": ["JAMES 趙雨凡"]
+  },
+  {
+    "id": "W0ptxjKSU-U",
+    "youtubeId": "W0ptxjKSU-U",
+    "title": "[선공개] K-Fancam 코르티스 주훈 직캠 '상남자 (Boy In Luv)' (CORTIS JUHOON Fancam) @2026 뮤직뱅크 글로벌 페스티벌 IN JAPAN",
+    "date": "2026-12-17",
+    "category": "stage",
+    "subtype": "音樂節/歌謠大戰",
+    "album": "其他歌曲",
+    "song": ["Boy In Luv"],
+    "members": ["JUHOON 金主訓"]
+  },
+  {
+    "id": "2dNUvkChHtM",
+    "youtubeId": "2dNUvkChHtM",
+    "title": "[선공개] K-Fancam 코르티스 마틴 직캠 '상남자 (Boy In Luv)' (CORTIS MARTIN Fancam) @2026 뮤직뱅크 글로벌 페스티벌 IN JAPAN",
+    "date": "2026-12-17",
+    "category": "stage",
+    "subtype": "音樂節/歌謠大戰",
+    "album": "其他歌曲",
+    "song": ["Boy In Luv"],
+    "members": ["MARTIN 朴宇宙"]
+  },
+  {
+    "id": "KluT2SrNZ9U",
+    "youtubeId": "KluT2SrNZ9U",
+    "title": "[선공개] K-Fancam 코르티스 성현 직캠 '상남자 (Boy In Luv)' (CORTIS SEONGHYEON Fancam) @2026 뮤직뱅크 글로벌 페스티벌 IN JAPAN",
+    "date": "2026-12-17",
+    "category": "stage",
+    "subtype": "音樂節/歌謠大戰",
+    "album": "其他歌曲",
+    "song": ["Boy In Luv"],
+    "members": ["SEONGHYEON 嚴成玹"]
+  },
+  {
+    "id": "oAY3i_k6dAc",
+    "youtubeId": "oAY3i_k6dAc",
+    "title": "[선공개] K-Fancam 코르티스 건호 직캠 '상남자 (Boy In Luv)' (CORTIS KEONHO Fancam) @2026 뮤직뱅크 글로벌 페스티벌 IN JAPAN",
+    "date": "2026-12-17",
+    "category": "stage",
+    "subtype": "音樂節/歌謠大戰",
+    "album": "其他歌曲",
+    "song": ["Boy In Luv"],
+    "members": ["KEONHO 安乾鎬"]
   }
 ]
