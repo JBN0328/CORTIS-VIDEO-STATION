@@ -9704,5 +9704,28 @@
     "album": "其他歌曲",
     "song": ["Boy In Luv"],
     "members": ["KEONHO 安乾鎬"]
+  },
+  {
+    "id": "uvfAoGu8bfI",
+    "youtubeId": "uvfAoGu8bfI",
+    "title": "혼마니 아리가또네 MAMA",
+    "date": "2026-12-21",
+    "category": "official",
+    "subtype": "八點檔",
+    "members": ["GROUP"],
+    "tags": ["MAMA", "頒獎典禮", "左撇子", "感動", "流眼淚", "哭", "ほんまにありがとう"],
+    "description": "CORTIS 準備並參與 MAMA 舞台與頒獎典禮的幕後過程，大家因為拿到年度製作而感動落淚。",
+    "timestamps": []
+  },
+  {
+    "id": "9-Fv6yzCJMo",
+    "youtubeId": "9-Fv6yzCJMo",
+    "title": "[#AAA2026] CORTIS(코르티스)| Backstage Interview",
+    "date": "2026-12-21",
+    "category": "variety",
+    "subtype": "訪問",
+    "members": ["GROUP"],
+    "tags": [],
+    "description": "CORTIS 在 2026 Asia Artist Awards 的後台採訪。"
   }
 ]
