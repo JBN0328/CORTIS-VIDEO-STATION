@@ -9433,7 +9433,8 @@
     "category": "stage",
     "subtype": "頒獎典禮",
     "album": "其他歌曲",
-    "song": "왼손잡이",
+    "song": "왼손잡이(左撇子)",
+    "tags": ["左撇子", "Panic"],
     "members": ["MARTIN 朴宇宙", "SEONGHYEON 嚴成玹"]
   },
   {
@@ -9760,7 +9761,7 @@
     "category": "stage",
     "subtype": "音樂節/歌謠大戰",
     "album": "其他歌曲",
-    "song": ["안녕이란 말 대신"],
+    "song": ["안녕이란 말 대신(代替說再見)"],
     "members": ["GROUP"],
     "tags": ["代替說再見", "Rain"],
     "description": "*需要轉VPN才看得到影片*"
@@ -9785,7 +9786,7 @@
     "category": "stage",
     "subtype": "音樂節/歌謠大戰",
     "album": "其他歌曲",
-    "song": ["안녕이란 말 대신"],
+    "song": ["안녕이란 말 대신(代替說再見)"],
     "members": ["JAMES 趙雨凡"],
     "tags": ["代替說再見", "Rain"],
     "description": "*需要轉VPN才看得到影片*"
@@ -9798,7 +9799,7 @@
     "category": "stage",
     "subtype": "音樂節/歌謠大戰",
     "album": "其他歌曲",
-    "song": ["안녕이란 말 대신"],
+    "song": ["안녕이란 말 대신(代替說再見)"],
     "members": ["JUHOON 金主訓"],
     "tags": ["代替說再見", "Rain"],
     "description": "*需要轉VPN才看得到影片*"
@@ -9811,7 +9812,7 @@
     "category": "stage",
     "subtype": "音樂節/歌謠大戰",
     "album": "其他歌曲",
-    "song": ["안녕이란 말 대신"],
+    "song": ["안녕이란 말 대신(代替說再見)"],
     "members": ["MARTIN 朴宇宙"],
     "tags": ["代替說再見", "Rain"],
     "description": "*需要轉VPN才看得到影片*"
@@ -9824,7 +9825,7 @@
     "category": "stage",
     "subtype": "音樂節/歌謠大戰",
     "album": "其他歌曲",
-    "song": ["안녕이란 말 대신"],
+    "song": ["안녕이란 말 대신(代替說再見)"],
     "members": ["SEONGHYEON 嚴成玹"],
     "tags": ["代替說再見", "Rain"],
     "description": "*需要轉VPN才看得到影片*"
@@ -9837,7 +9838,7 @@
     "category": "stage",
     "subtype": "音樂節/歌謠大戰",
     "album": "其他歌曲",
-    "song": ["안녕이란 말 대신"],
+    "song": ["안녕이란 말 대신(代替說再見)"],
     "members": ["KEONHO 安乾鎬"],
     "tags": ["代替說再見", "Rain"],
     "description": "*需要轉VPN才看得到影片*"
