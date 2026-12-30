@@ -9764,7 +9764,7 @@
     "song": ["안녕이란 말 대신(代替說再見)"],
     "members": ["GROUP"],
     "tags": ["代替說再見", "Rain"],
-    "description": "*需要轉VPN才看得到影片*"
+    "description": "*在台灣需要轉VPN才看得到影片*"
   },
   {
     "id": "bByX38LkrvU",
@@ -9776,7 +9776,7 @@
     "album": "GREENGREEN",
     "song": ["Wassup", "REDRED"],
     "members": ["GROUP"],
-    "description": "*需要轉VPN才看得到影片*"
+    "description": "*在台灣需要轉VPN才看得到影片*"
   },
   {
     "id": "U44xy5ejFzU",
@@ -9789,7 +9789,7 @@
     "song": ["안녕이란 말 대신(代替說再見)"],
     "members": ["JAMES 趙雨凡"],
     "tags": ["代替說再見", "Rain"],
-    "description": "*需要轉VPN才看得到影片*"
+    "description": "*在台灣需要轉VPN才看得到影片*"
   },
   {
     "id": "hlIAINdkmrE",
@@ -9802,7 +9802,7 @@
     "song": ["안녕이란 말 대신(代替說再見)"],
     "members": ["JUHOON 金主訓"],
     "tags": ["代替說再見", "Rain"],
-    "description": "*需要轉VPN才看得到影片*"
+    "description": "*在台灣需要轉VPN才看得到影片*"
   },
   {
     "id": "8REVK5kMQIc",
@@ -9815,7 +9815,7 @@
     "song": ["안녕이란 말 대신(代替說再見)"],
     "members": ["MARTIN 朴宇宙"],
     "tags": ["代替說再見", "Rain"],
-    "description": "*需要轉VPN才看得到影片*"
+    "description": "*在台灣需要轉VPN才看得到影片*"
   },
   {
     "id": "a_ReDQ4I9SY",
@@ -9828,7 +9828,7 @@
     "song": ["안녕이란 말 대신(代替說再見)"],
     "members": ["SEONGHYEON 嚴成玹"],
     "tags": ["代替說再見", "Rain"],
-    "description": "*需要轉VPN才看得到影片*"
+    "description": "*在台灣需要轉VPN才看得到影片*"
   },
   {
     "id": "YcfR2KxVBs0",
@@ -9841,6 +9841,89 @@
     "song": ["안녕이란 말 대신(代替說再見)"],
     "members": ["KEONHO 安乾鎬"],
     "tags": ["代替說再見", "Rain"],
-    "description": "*需要轉VPN才看得到影片*"
+    "description": "*在台灣需要轉VPN才看得到影片*"
+  },
+  {
+    "id": "9GeMSED6RFI",
+    "youtubeId": "9GeMSED6RFI",
+    "title": "[2026 가요대전 30th 4K] 코르티스 제임스 'Wassup + REDRED' (CORTIS JAMES FanCam) @SBS GayoDaejeon 261225",
+    "date": "2026-12-29",
+    "category": "stage",
+    "subtype": "音樂節/歌謠大戰",
+    "album": "GREENGREEN",
+    "song": ["Wassup", "REDRED"],
+    "members": ["JAMES 趙雨凡"],
+    "description": "*在台灣需要轉VPN才看得到影片*"
+  },
+  {
+    "id": "L4pdYoydicI",
+    "youtubeId": "L4pdYoydicI",
+    "title": "[2026 가요대전 30th 4K] 코르티스 주훈 'Wassup + REDRED' (CORTIS JUHOON FanCam) @SBS GayoDaejeon 261225",
+    "date": "2026-12-29",
+    "category": "stage",
+    "subtype": "音樂節/歌謠大戰",
+    "album": "GREENGREEN",
+    "song": ["Wassup", "REDRED"],
+    "members": ["JUHOON 金主訓"],
+    "description": "*在台灣需要轉VPN才看得到影片*"
+  },
+  {
+    "id": "hvrYLLYcSlU",
+    "youtubeId": "hvrYLLYcSlU",
+    "title": "[2026 가요대전 30th 4K] 코르티스 마틴 'Wassup + REDRED' (CORTIS MARTIN FanCam) @SBS GayoDaejeon 261225",
+    "date": "2026-12-29",
+    "category": "stage",
+    "subtype": "音樂節/歌謠大戰",
+    "album": "GREENGREEN",
+    "song": ["Wassup", "REDRED"],
+    "members": ["MARTIN 朴宇宙"],
+    "description": "*在台灣需要轉VPN才看得到影片*"
+  },
+  {
+    "id": "6Z4tNB5HxnY",
+    "youtubeId": "6Z4tNB5HxnY",
+    "title": "[2026 가요대전 30th 4K] 코르티스 성현 'Wassup + REDRED' (CORTIS SEONGHYEON FanCam) @SBS GayoDaejeon 261225",
+    "date": "2026-12-29",
+    "category": "stage",
+    "subtype": "音樂節/歌謠大戰",
+    "album": "GREENGREEN",
+    "song": ["Wassup", "REDRED"],
+    "members": ["SEONGHYEON 嚴成玹"],
+    "description": "*在台灣需要轉VPN才看得到影片*"
+  },
+  {
+    "id": "NTStPr9dEqs",
+    "youtubeId": "NTStPr9dEqs",
+    "title": "[2026 가요대전 30th 4K] 코르티스 건호 'Wassup + REDRED' (CORTIS KEONHO FanCam) @SBS GayoDaejeon 261225",
+    "date": "2026-12-29",
+    "category": "stage",
+    "subtype": "音樂節/歌謠大戰",
+    "album": "GREENGREEN",
+    "song": ["Wassup", "REDRED"],
+    "members": ["KEONHO 安乾鎬"],
+    "description": "*在台灣需要轉VPN才看得到影片*"
+  },
+  {
+    "id": "pAuPQSE9npU",
+    "youtubeId": "pAuPQSE9npU",
+    "title": "bAAAck in Kaohsiung",
+    "date": "2026-12-29",
+    "category": "official",
+    "subtype": "八點檔",
+    "members": ["GROUP"],
+    "tags": ["高雄", "台灣", "AAA頒獎典禮", "盲盒", "迪士尼", "烏蘇拉", "小胖子", "屹耳", "頸枕", "世運", "高雄國家體育場", "蜘蛛", "風"],
+    "description": "CORTIS去高雄參加AAA頒獎典禮的花絮。",
+    "timestamps": []
+  },
+   {
+    "id": "-bO7OZNiVSw",
+    "youtubeId": "-bO7OZNiVSw",
+    "title": "CORTIS スペシャルコメント『第68回 輝く！日本レコード大賞』【TBS】",
+    "date": "2026-12-29",
+    "category": "other",
+    "subtype": "廣告",
+    "members": ["GROUP"],
+    "tags": ["TBS"],
+    "description": "*需要轉VPN到日本才看得到影片*"
   }
 ]
