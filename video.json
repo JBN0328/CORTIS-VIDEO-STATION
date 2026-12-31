@@ -9925,5 +9925,36 @@
     "members": ["GROUP"],
     "tags": ["TBS"],
     "description": "*需要轉VPN到日本才看得到影片*"
+  },
+  {
+    "id": "oLOmzvBuBx4",
+    "youtubeId": "oLOmzvBuBx4",
+    "title": "CORTIS - PACK IT UP [2026 뮤직뱅크 글로벌 페스티벌 IN JAPAN DAY2] | KBS 261230 방송",
+    "date": "2026-12-30",
+    "category": "stage",
+    "subtype": "音樂節/歌謠大戰",
+    "album": "GREENGREEN",
+    "song": ["PACK IT UP"],
+    "members": ["GROUP"]
+  },
+  {
+    "id": "tmScJPIn91Y",
+    "youtubeId": "tmScJPIn91Y",
+    "title": "CORTIS - REDRED [2026 뮤직뱅크 글로벌 페스티벌 IN JAPAN DAY2] | KBS 261230 방송",
+    "date": "2026-12-30",
+    "category": "stage",
+    "subtype": "音樂節/歌謠大戰",
+    "album": "GREENGREEN",
+    "song": ["REDRED"],
+    "members": ["GROUP"]
+  },
+  {
+    "id": "cBWrXLhsWYs",
+    "youtubeId": "cBWrXLhsWYs",
+    "title": "CORTIS (코르티스) ‘상남자 (Boy In Luv)’ Dance Practice | 원곡 : BTS (방탄소년단)",
+    "date": "2026-12-30",
+    "category": "official",
+    "subtype": "練習室",
+    "members": ["GROUP"]
   }
 ]
