@@ -9979,5 +9979,82 @@
     "album": "其他歌曲",
     "song": ["Boy In Luv"],
     "members": ["GROUP"]
+  },
+  {
+    "id": "zwYfdXkwSYg",
+    "youtubeId": "zwYfdXkwSYg",
+    "title": "[K-Choreo 8K] 코르티스 직캠 'PACK IT UP' (CORTIS Choreography) @2026 뮤직뱅크 글로벌 페스티벌 IN JAPAN",
+    "date": "2026-12-31",
+    "category": "stage",
+    "subtype": "音樂節/歌謠大戰",
+    "album": "GREENGREEN",
+    "song": ["PACK IT UP"],
+    "members": ["GROUP"]
+  },
+  {
+    "id": "S-lJq9SgV7I",
+    "youtubeId": "S-lJq9SgV7I",
+    "title": "[K-Choreo 8K] 코르티스 직캠 'REDRED' (CORTIS Choreography) @2026 뮤직뱅크 글로벌 페스티벌 IN JAPAN",
+    "date": "2026-12-31",
+    "category": "stage",
+    "subtype": "音樂節/歌謠大戰",
+    "album": "GREENGREEN",
+    "song": ["REDRED"],
+    "members": ["GROUP"]
+  },
+  {
+    "id": "b7u6VCP_VHw",
+    "youtubeId": "b7u6VCP_VHw",
+    "title": "[K-Fancam] 코르티스 제임스 직캠 'REDRED + PACK IT UP' (CORTIS JAMES Fancam) @2026 뮤직뱅크 글로벌 페스티벌 IN JAPAN",
+    "date": "2026-12-31",
+    "category": "stage",
+    "subtype": "音樂節/歌謠大戰",
+    "album": "GREENGREEN",
+    "song": ["REDRED", "PACK IT UP"],
+    "members": ["JAMES 趙雨凡"]
+  },
+  {
+    "id": "rsvJb1TcVeM",
+    "youtubeId": "rsvJb1TcVeM",
+    "title": "[K-Fancam] 코르티스 주훈 직캠 'REDRED + PACK IT UP' (CORTIS JUHOON Fancam) @2026 뮤직뱅크 글로벌 페스티벌 IN JAPAN",
+    "date": "2026-12-31",
+    "category": "stage",
+    "subtype": "音樂節/歌謠大戰",
+    "album": "GREENGREEN",
+    "song": ["REDRED", "PACK IT UP"],
+    "members": ["JUHOON 金主訓"]
+  },
+  {
+    "id": "_2aZfGxVyVk",
+    "youtubeId": "_2aZfGxVyVk",
+    "title": "[K-Fancam] 코르티스 마틴 직캠 'REDRED + PACK IT UP' (CORTIS MARTIN Fancam) @2026 뮤직뱅크 글로벌 페스티벌 IN JAPAN",
+    "date": "2026-12-31",
+    "category": "stage",
+    "subtype": "音樂節/歌謠大戰",
+    "album": "GREENGREEN",
+    "song": ["REDRED", "PACK IT UP"],
+    "members": ["MARTIN 朴宇宙"]
+  },
+  {
+    "id": "ChMi19kVMXM",
+    "youtubeId": "ChMi19kVMXM",
+    "title": "[K-Fancam] 코르티스 성현 직캠 'REDRED + PACK IT UP' (CORTIS SEONGHYEON Fancam) @2026 뮤직뱅크 글로벌 페스티벌 IN JAPAN",
+    "date": "2026-12-31",
+    "category": "stage",
+    "subtype": "音樂節/歌謠大戰",
+    "album": "GREENGREEN",
+    "song": ["REDRED", "PACK IT UP"],
+    "members": ["SEONGHYEON 嚴成玹"]
+  },
+  {
+    "id": "Lw2-xVvke60",
+    "youtubeId": "Lw2-xVvke60",
+    "title": "[K-Fancam] 코르티스 건호 직캠 'REDRED + PACK IT UP' (CORTIS KEONHO Fancam) @2026 뮤직뱅크 글로벌 페스티벌 IN JAPAN",
+    "date": "2026-12-31",
+    "category": "stage",
+    "subtype": "音樂節/歌謠大戰",
+    "album": "GREENGREEN",
+    "song": ["REDRED", "PACK IT UP"],
+    "members": ["KEONHO 安乾鎬"]
   }
 ]
